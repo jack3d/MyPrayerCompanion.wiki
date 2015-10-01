@@ -1,6 +1,6 @@
 Welcome to the MyPrayerCompanion wiki!
 
- **# Week 1 (Implementation phase):**
+  # **Week 1 (Implementation phase):**
 
 - I started coding for the calculation for prayer times
 - Started creating a java class first so i can clear backend befor i join it with a UI.
