@@ -13,8 +13,8 @@ Welcome to the MyPrayerCompanion wiki!
 
  **Next Weeks Plan: **
 
--Get prayertimings class working
--Creating simple menu to launch class as activity
+- Get prayertimings class working
+- Creating simple menu to launch class as activity
 
 
  ** Week 2 (Implementation phase):**
