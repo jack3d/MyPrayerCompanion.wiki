@@ -51,3 +51,17 @@ Welcome to the MyPrayerCompanion wiki!
 -Refine Qiblah Activity
 -Start working on nearest mosque activity
 
+
+ ** Week 4 (Implementation phase):**
+
+- -+= Nearest Mosque, as planned, could not be started because my android device died, will start soon =+-  
+- Updated Main Menu UI from static buttons to animated wearble view
+
+ **Learning for this week:**
+ 
+- playing with Wearable List Views
+- Adding and animating icons in layout
+
+ **Next Weeks Plan: **
+
+- Start working on nearest mosque activity
