@@ -65,3 +65,41 @@ Welcome to the MyPrayerCompanion wiki!
  **Next Weeks Plan: **
 
 - Start working on nearest mosque activity
+
+
+ ** Week 5 (Implementation phase):**
+
+- Got Nearest Mosques List running
+- Retrieve Nearest Mosques List from API call, parse them, rank based on distance and show nearest 4 mosques in a listview
+- The API call is made on a phone and then the parsed JSON is sent to the wearable via the data-handling layer
+
+ **Learning for this week:**
+ 
+- Using places API
+- Parsing JSON responses from API call
+- Placing Parameters for call requests
+- Sending/Receiving messages via the data-handling layer
+
+ **Next Weeks Plan: **
+
+- Improve Qibla Activity
+
+
+ ** Week 6 (Implementation phase):**
+
+- Total revisit of Qibla Activity, previously using sensor.orientation which was deprecated.
+- Implemented Qibla compass using accelerometer and magnetometer
+- Worked on Mosque Activity to improve UI
+
+
+ **Learning for this week:**
+ 
+- Better Use of Sensors
+- Clickable listviews UI
+
+
+ **Next Weeks Plan: **
+
+- Add feature to nearest mosque activity
+
+
