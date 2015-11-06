@@ -103,3 +103,20 @@ Welcome to the MyPrayerCompanion wiki!
 - Add feature to nearest mosque activity
 
 
+** Week 7 (Implementation phase):**
+
+- Worked on Mosque Activity to improve UI
+- Implemented Maps activity on Wearable Device
+- Can add markers and see info on map on wearable device
+
+
+ **Learning for this week:**
+ 
+- Further Wearables UI
+- Maps on Android Wear
+
+
+ **Next Weeks Plan: **
+
+- Improve Map activity.
+
