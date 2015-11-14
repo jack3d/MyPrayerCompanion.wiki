@@ -120,3 +120,21 @@ Welcome to the MyPrayerCompanion wiki!
 
 - Improve Map activity.
 
+
+** Week 8 (Implementation phase):**
+
+- Worked on Mosque Activity to link maps with UI
+- Maps activity on Wearable Device for each mosque
+- Removed Info UI of mosque and linked mosques directly to maps
+
+
+ **Learning for this week:**
+ 
+- Further Maps on Android Wear
+- Parsing and passing data to maps activity through data-handler
+
+
+ **Next Weeks Plan: **
+
+- Implement some more changes in Mosque activity.
+
